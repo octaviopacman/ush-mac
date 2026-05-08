@@ -53,3 +53,29 @@ dkms.conf
 
 # debug information files
 *.dwo
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Iconos personalizados
+Icon?
+
+# Thumbnails
+._*
+
+# Archivos de volumen
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+
+# Archivos de red
+.AppleDB
+.AppleDesktop
+Network Trash Folder
+Temporary Items
+.apdisk
